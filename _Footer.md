@@ -1,2 +1,2 @@
 Custom footer
-[https://youtube.com](YouTube)
+[YouTube](https://youtube.com)
